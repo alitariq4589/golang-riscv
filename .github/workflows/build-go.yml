@@ -76,6 +76,7 @@ jobs:
       - name: Build
         run: |
           cd go/src
+          export GOMAXPROCS=4
           ./all.bash
 
       - name: Verify installation
