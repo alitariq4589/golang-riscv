@@ -50,11 +50,12 @@ jobs:
           set -eux
 
           # Tweak Git to be more resilient on CI
-          git config --global http.postBuffer 524288000
-          git config --global http.maxRequests 2
-          git config --global core.compression 0
+          git config --global http.version HTTP/2
+          git config https.postBuffer 1048576000
+          git config http.postBuffer 1048576000
 
-          rm -rf go installed_binaries
+
+          rm -rf go
           git clone --depth=1 --no-tags https://go.googlesource.com/go
           cd go
 
