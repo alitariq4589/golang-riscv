@@ -81,7 +81,7 @@ jobs:
 
       - name: Verify installation
         run: |
-          ./go/bin/go --version
+          ./go/bin/go version
 
       - name: Get Go version and set outputs
         id: get-version
