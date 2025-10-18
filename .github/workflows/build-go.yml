@@ -62,7 +62,7 @@ jobs:
           git fetch --tags --depth=1
           git submodule update --recursive --remote
 
-          LATEST_TAG=$(git tag -l "v*" | sort -V | tail -n 1)
+          LATEST_TAG=$(git tag -l "go*" | sort -V | tail -n 1)
           echo "Checking out $LATEST_TAG"
 
           # Fetch and checkout just that tag commit (still shallow)
